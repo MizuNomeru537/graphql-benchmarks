@@ -24,3 +24,7 @@ graphql/gqlgen/main
 tailcall-src
 
 metals.*
+
+# Analyze
+analyze/dist/
+analyze/node_modules/
