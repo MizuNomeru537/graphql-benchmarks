@@ -1,0 +1,16 @@
+{
+  "name": "graphql-benchmarks-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "analyze": "npm run build && node dist/src/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test dist/tests/parser.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
